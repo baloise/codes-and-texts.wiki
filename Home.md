@@ -5,6 +5,6 @@ Here you will find everything about CATs.
 
 For example 
 
-* [How the client works]
-* [How the backend works]
-* [How code generation works]
+* [[How the client works|Client]]
+* [[How the backend works|Server]]
+* [[How code generation works|CaT-API]]
